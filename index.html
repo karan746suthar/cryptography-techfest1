@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Accessed</title>
+<style>
+body {
+    background-color: black;
+    color: #00FF41;
+    font-family: monospace;
+    text-align: center;
+    padding-top: 100px;
+}
+.glow {
+    font-size: 48px;
+    text-shadow: 0 0 10px #00FF41, 0 0 20px #00FF41;
+}
+.sub {
+    font-size: 24px;
+    margin-top: 30px;
+}
+.blink {
+    animation: blink 1s infinite;
+}
+@keyframes blink {
+    0% {opacity: 1;}
+    50% {opacity: 0;}
+    100% {opacity: 1;}
+}
+</style>
+</head>
+<body>
+
+<div class="glow">⚠ SYSTEM ACCESS DETECTED ⚠</div>
+<div class="sub">Decrypting message...</div>
+<div class="sub blink" id="message"></div>
+
+<script>
+setTimeout(function(){
+    document.getElementById("message").innerHTML = 
+    "You caught & hence scammed";
+}, 3000);
+</script>
+
+</body>
+</html>
