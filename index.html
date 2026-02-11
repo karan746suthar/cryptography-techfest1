@@ -9,7 +9,7 @@ body {
     color: #00FF41;
     font-family: monospace;
     text-align: center;
-    padding-top: 100px;
+    padding-top: 80px;
 }
 .glow {
     font-size: 48px;
@@ -18,6 +18,13 @@ body {
 .sub {
     font-size: 24px;
     margin-top: 30px;
+}
+.alert {
+    font-size: 40px;
+    color: red;
+    margin-top: 50px;
+    font-weight: bold;
+    text-shadow: 0 0 10px red, 0 0 20px red;
 }
 .blink {
     animation: blink 1s infinite;
@@ -34,6 +41,11 @@ body {
 <div class="glow">⚠ SYSTEM ACCESS DETECTED ⚠</div>
 <div class="sub">Decrypting message...</div>
 <div class="sub blink" id="message"></div>
+
+<div class="alert">
+⚠ Har kisi QR ko scan nahi karte,<br>
+Savdhan rahe Satark rahe !!! ⚠
+</div>
 
 <script>
 setTimeout(function(){
